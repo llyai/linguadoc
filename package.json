@@ -1,0 +1,15 @@
+{
+  "name": "linguadoc",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Markdown 文档翻译（Google / 必应），支持 10 万字符、格式保留，可本地打开或部署到 Cloudflare Pages",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "test": "node tests/engine.test.js && node tests/html-engine.test.js",
+    "dev": "node scripts/build.js && npx wrangler pages dev public --port 8788",
+    "deploy": "node scripts/build.js && npx wrangler pages deploy public --project-name linguadoc"
+  },
+  "devDependencies": {
+    "wrangler": "^4.176.0"
+  }
+}

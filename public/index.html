@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <!-- seo:start（由 scripts/build.js 生成，请勿手动修改） -->
+  <title>Free Markdown &amp; HTML File Translator Online | LinguaDoc</title>
+  <meta name="description" content="Translate Markdown (.md) and HTML files free with Google Translate or Bing. Up to 100,000 characters, code and formatting kept, 60+ languages." />
+  <meta name="keywords" content="markdown translator, translate markdown file, md file translator, markdown translation online, html file translator, translate html file, README translator, document translator, google translate markdown, bing translator" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://linguadoc.pages.dev/" />
+  <link rel="alternate" hreflang="en" href="https://linguadoc.pages.dev/" />
+  <link rel="alternate" hreflang="zh-CN" href="https://linguadoc.pages.dev/zh" />
+  <link rel="alternate" hreflang="x-default" href="https://linguadoc.pages.dev/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="LinguaDoc" />
+  <meta property="og:title" content="LinguaDoc – Free Markdown &amp; HTML File Translator" />
+  <meta property="og:description" content="Translate .md and .html files up to 100,000 characters with Google Translate or Bing. Formatting and code stay intact." />
+  <meta property="og:url" content="https://linguadoc.pages.dev/" />
+  <meta property="og:image" content="https://linguadoc.pages.dev/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="LinguaDoc – Free Markdown &amp; HTML File Translator" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="zh_CN" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="LinguaDoc – Free Markdown &amp; HTML File Translator" />
+  <meta name="twitter:description" content="Translate .md and .html files up to 100,000 characters with Google Translate or Bing. Formatting and code stay intact." />
+  <meta name="twitter:image" content="https://linguadoc.pages.dev/og-image.png" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://linguadoc.pages.dev/#website","url":"https://linguadoc.pages.dev/","name":"LinguaDoc","inLanguage":["en","zh-CN"]},{"@type":"WebApplication","@id":"https://linguadoc.pages.dev/#app","name":"LinguaDoc Markdown & HTML Translator","url":"https://linguadoc.pages.dev/","description":"Translate Markdown (.md) and HTML files free with Google Translate or Bing. Up to 100,000 characters, code and formatting kept, 60+ languages.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","inLanguage":"en","isAccessibleForFree":true,"image":"https://linguadoc.pages.dev/og-image.png","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"featureList":["Translate Markdown files up to 100,000 characters","Translate HTML files without breaking code","Google Translate and Bing Translator engines","60+ languages with auto-detection","Keep brand names untranslated","Download translated .md and .html files"]},{"@type":"FAQPage","@id":"https://linguadoc.pages.dev/#faq","inLanguage":"en","mainEntity":[{"@type":"Question","name":"Is LinguaDoc free to use?","acceptedAnswer":{"@type":"Answer","text":"Yes. LinguaDoc is free and needs no sign-up. It uses the same public web translation services as Google Translate and Microsoft Bing Translator."}},{"@type":"Question","name":"How large a file can I translate?","acceptedAnswer":{"@type":"Answer","text":"Markdown and text files can be up to 100,000 characters, far beyond the roughly 5,000-character limit of the Google and Bing web pages. HTML files can be up to 60 MB. Long content is split into batches and translated automatically."}},{"@type":"Question","name":"Will translation break my Markdown formatting?","acceptedAnswer":{"@type":"Answer","text":"No. Headings, lists, task lists, tables, code blocks, inline code, links, images, footnotes, HTML and YAML front matter are preserved. Only human-readable text is sent for translation."}},{"@type":"Question","name":"How does HTML translation keep my page working?","acceptedAnswer":{"@type":"Answer","text":"Only the text people read is replaced. Scripts, styles, attributes, data keys and embedded images are untouched, and any text that the page’s code compares, searches or matches with a regular expression is skipped automatically."}},{"@type":"Question","name":"Can I keep brand or product names in the original language?","acceptedAnswer":{"@type":"Answer","text":"Yes. Add them to the “Keep these words untranslated” list. For HTML files, LinguaDoc also suggests likely brand names after analyzing the file."}},{"@type":"Question","name":"Should I use Google Translate or Bing?","acceptedAnswer":{"@type":"Answer","text":"Both are free and you can switch at any time. Bing is often a little faster; Google tends to read more naturally when brand names are protected. If one service is blocked on your network, use the other."}},{"@type":"Question","name":"Are my documents uploaded or stored?","acceptedAnswer":{"@type":"Answer","text":"No. Files are read in your browser and the text is sent only to the translation service you choose. LinguaDoc does not keep a copy."}}]}]}</script>
+  <!-- seo:end -->
+  <meta name="theme-color" content="#0f3d75" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <link rel="preconnect" href="https://translate-pa.googleapis.com" crossorigin />
+  <link rel="preconnect" href="https://edge.microsoft.com" crossorigin />
+  <link rel="stylesheet" href="assets/css/app.css" />
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-swap" viewBox="0 0 24 24"><path d="M7 4 3 8l4 4M3 8h14M17 20l4-4-4-4M21 16H7" /></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" /></symbol>
+    <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V4M7 9l5-5 5 5M4 16v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" /></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z" /><path d="M14 3v5h5M9 13h6M9 17h4" /></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12" /></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2" /><path d="M5 15V6a2 2 0 0 1 2-2h9" /></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v12M7 11l5 5 5-5M4 20h16" /></symbol>
+    <symbol id="i-settings" viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h4M12 17h8" /><circle cx="16" cy="7" r="2" /><circle cx="10" cy="17" r="2" /></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 5 5L20 7" /></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5" /></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z" /><circle cx="12" cy="12" r="3" /></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 12a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2l1-12M9 7V4h6v3" /></symbol>
+    <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M5.6 18.4l2.8-2.8M15.6 8.4l2.8-2.8" /></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z" /><path d="m9 12 2 2 4-4" /></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5z" /><path d="m3 13 9 5 9-5" /></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z" /></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" /><path d="M12 8v5M12 16.5v.5" /></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z" /></symbol>
+  </svg>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="index.html" data-home aria-label="LinguaDoc">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="url(#bg)"/><defs><linearGradient id="bg" x1="0" y1="0" x2="32" y2="32"><stop offset="0" stop-color="#1b5fae"/><stop offset="1" stop-color="#0b2f5e"/></linearGradient></defs><text x="7.5" y="20.5" font-size="12.5" font-weight="700" fill="#fff" font-family="PingFang SC, Microsoft YaHei, sans-serif">文</text><text x="17.5" y="24.5" font-size="10.5" font-weight="700" fill="#9cc3f5" font-family="Inter, Arial, sans-serif">A</text></svg>
+        </span>
+        <span class="brand-text">
+          <strong>LinguaDoc</strong>
+          <em data-i18n="brand.sub">Markdown &amp; HTML Translator</em>
+        </span>
+      </a>
+      <nav class="topnav">
+        <div class="lang-switch" role="navigation" aria-label="Language" data-i18n-attr="aria-label:nav.lang">
+          <a href="index.html" hreflang="en" lang="en" data-lang-link="en" aria-current="page">EN</a>
+          <a href="zh.html" hreflang="zh-CN" lang="zh-CN" data-lang-link="zh">中文</a>
+        </div>
+        <span class="route-pill" id="routePill" title="Network route" data-i18n-attr="title:route.pill"><i class="dot"></i><span id="routeLabel" data-i18n="set.direct">Direct</span></span>
+        <button class="icon-btn" id="settingsBtn" aria-haspopup="dialog" aria-expanded="false" title="Settings" aria-label="Settings" data-i18n-attr="title:settings;aria-label:settings">
+          <svg class="ic"><use href="#i-settings" /></svg>
+        </button>
+        <div class="popover settings-pop" id="settingsPop" role="dialog" aria-label="Settings" data-i18n-attr="aria-label:settings" hidden>
+          <div class="pop-title" data-i18n="set.route">Network route</div>
+          <div class="radio-list" id="routeOptions">
+            <label class="radio"><input type="radio" name="route" value="auto" /><span><b data-i18n="set.auto">Automatic</b><small data-i18n="set.auto.d">Direct first; switches to the Cloudflare relay if direct access fails</small></span></label>
+            <label class="radio"><input type="radio" name="route" value="direct" /><span><b data-i18n="set.direct">Direct</b><small data-i18n="set.direct.d">Your browser calls the translation service directly (used when opened locally)</small></span></label>
+            <label class="radio" id="proxyOption"><input type="radio" name="route" value="proxy" /><span><b data-i18n="set.proxy">Cloudflare relay</b><small id="proxyHint" data-i18n="set.proxy.d">Checking…</small></span></label>
+          </div>
+          <div class="pop-sep"></div>
+          <label class="switch-row">
+            <span><b data-i18n="set.instant">Instant translation</b><small data-i18n="set.instant.d">Translate automatically when you pause typing (up to 5,000 characters)</small></span>
+            <input type="checkbox" id="instantToggle" class="switch" />
+          </label>
+          <label class="switch-row" style="margin-top:10px">
+            <span><b data-i18n="set.breaks">Keep original line breaks</b><small data-i18n="set.breaks.d">Wrapped lines inside a paragraph stay line-for-line; when off, lines are joined for smoother translation (renders the same)</small></span>
+            <input type="checkbox" id="keepBreaksToggle" class="switch" />
+          </label>
+          <div class="pop-sep"></div>
+          <div class="pop-title" data-i18n="set.terms">Keep these words untranslated</div>
+          <textarea id="keepTermsInput" class="terms-input" rows="3" spellcheck="false" placeholder="Brand or product names, separated by commas or new lines, e.g. Augex, Garnier" data-i18n-attr="placeholder:set.terms.ph"></textarea>
+          <small class="pop-hint" data-i18n="set.terms.d">Applies to Markdown and HTML · case-sensitive · whole words only</small>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1 id="heroTitle" data-i18n="hero.h1">Markdown &amp; HTML File Translator</h1>
+      <p id="heroDesc" data-i18n="hero.md">Translate Markdown documents of up to <b>100,000</b> characters with Google Translate or Bing. Headings, lists, tables, code blocks and links stay exactly as they are.</p>
+    </section>
+
+    <div class="toolrow">
+      <div class="mode-tabs" role="tablist" aria-label="Document type" data-i18n-attr="aria-label:mode.label" id="modeTabs">
+        <button role="tab" data-mode="md" aria-selected="true"><svg class="ic"><use href="#i-file" /></svg><span data-i18n="mode.md">Markdown / Text</span></button>
+        <button role="tab" data-mode="html" aria-selected="false"><svg class="ic"><use href="#i-code" /></svg><span data-i18n="mode.html">HTML file</span></button>
+      </div>
+      <div class="engine-switch" role="tablist" aria-label="Translation engine" data-i18n-attr="aria-label:engine.label" id="engineSwitch">
+        <button role="tab" data-engine="google" aria-selected="true">
+          <span class="eng-logo g" aria-hidden="true">G</span><span data-i18n="engine.google">Google Translate</span>
+        </button>
+        <button role="tab" data-engine="microsoft" aria-selected="false">
+          <span class="eng-logo b" aria-hidden="true">b</span><span data-i18n="engine.bing">Bing Translator</span>
+        </button>
+        <span class="engine-glider" aria-hidden="true"></span>
+      </div>
+    </div>
+
+    <section class="translator" id="translator" aria-label="Translator" data-i18n-attr="aria-label:translator">
+      <div class="langbar">
+        <div class="lang-side" data-side="from">
+          <div class="lang-tabs" id="fromTabs"></div>
+          <button class="lang-more" data-side="from" aria-label="Choose source language" data-i18n-attr="aria-label:lang.from" aria-expanded="false"><svg class="ic"><use href="#i-chevron" /></svg></button>
+        </div>
+        <button class="swap-btn" id="swapBtn" title="Swap languages (Ctrl/⌘ + Shift + S)" aria-label="Swap languages" data-i18n-attr="title:lang.swap.t;aria-label:lang.swap"><svg class="ic"><use href="#i-swap" /></svg></button>
+        <div class="lang-side" data-side="to">
+          <div class="lang-tabs" id="toTabs"></div>
+          <button class="lang-more" data-side="to" aria-label="Choose target language" data-i18n-attr="aria-label:lang.to" aria-expanded="false"><svg class="ic"><use href="#i-chevron" /></svg></button>
+        </div>
+
+        <div class="lang-panel" id="langPanel" hidden>
+          <div class="lang-search">
+            <svg class="ic"><use href="#i-search" /></svg>
+            <input type="text" id="langSearch" placeholder="Search languages" autocomplete="off" />
+          </div>
+          <div class="lang-grid" id="langGrid" role="listbox"></div>
+        </div>
+      </div>
+
+      <div class="panes" id="mdPanes">
+        <div class="pane pane-src" id="srcPane">
+          <div class="editor-wrap">
+            <textarea id="srcText" spellcheck="false" placeholder="Type or paste Markdown…" aria-label="Source text" data-i18n-attr="placeholder:md.ph;aria-label:md.src"></textarea>
+            <div class="empty-hint" id="srcHint">
+              <div class="hint-icon"><svg class="ic"><use href="#i-file" /></svg></div>
+              <p><span data-i18n="md.drop">Drop a <b>.md</b> file here, or</span> <button type="button" class="link-btn" id="hintUpload" data-i18n="md.pick">choose a file</button></p>
+              <small data-i18n="md.drop.d">.md / .markdown / .txt · up to 100,000 characters per file</small>
+            </div>
+            <div class="drop-mask" id="dropMask"><div><svg class="ic"><use href="#i-upload" /></svg><span data-i18n="md.release">Release to import the file</span></div></div>
+          </div>
+          <div class="pane-foot">
+            <div class="foot-left">
+              <button class="tool-btn" id="uploadBtn" title="Upload a Markdown file" data-i18n-attr="title:md.upload.t"><svg class="ic"><use href="#i-upload" /></svg><span data-i18n="md.upload">Upload file</span></button>
+              <div class="file-chip" id="fileChip" hidden>
+                <svg class="ic"><use href="#i-file" /></svg>
+                <span class="file-name" id="fileName"></span>
+                <button class="chip-x" id="fileClear" aria-label="Remove file" data-i18n-attr="aria-label:file.remove"><svg class="ic"><use href="#i-x" /></svg></button>
+              </div>
+              <button class="tool-btn ghost" id="clearBtn" title="Clear source text" aria-label="Clear source text" data-i18n-attr="title:md.clear;aria-label:md.clear" hidden><svg class="ic"><use href="#i-trash" /></svg></button>
+            </div>
+            <div class="foot-right">
+              <span class="counter" id="counter"><b>0</b> / 100,000</span>
+              <button class="primary-btn" id="translateBtn">
+                <span class="btn-label" data-i18n="btn.translate">Translate</span>
+                <kbd>⌘ ↵</kbd>
+              </button>
+            </div>
+          </div>
+          <input type="file" id="fileInput" accept=".md,.markdown,.mdown,.mkd,.mdx,.txt,text/markdown,text/plain" hidden />
+        </div>
+
+        <div class="pane pane-dst" id="dstPane">
+          <div class="progress" id="progress" aria-hidden="true"><i id="progressBar"></i></div>
+          <div class="dst-toolbar">
+            <div class="seg" role="tablist" aria-label="Output view" data-i18n-attr="aria-label:out.view">
+              <button role="tab" data-view="source" aria-selected="true"><svg class="ic"><use href="#i-code" /></svg>Markdown</button>
+              <button role="tab" data-view="preview" aria-selected="false"><svg class="ic"><use href="#i-eye" /></svg><span data-i18n="out.preview">Preview</span></button>
+            </div>
+            <span class="dst-meta" id="dstMeta"></span>
+          </div>
+          <div class="editor-wrap">
+            <textarea id="dstText" spellcheck="false" placeholder="Translation" aria-label="Translation" data-i18n-attr="placeholder:out.ph;aria-label:out.ph" dir="auto"></textarea>
+            <iframe id="preview" class="preview" title="Translation preview" data-i18n-attr="title:out.preview.t" sandbox="allow-popups allow-popups-to-escape-sandbox" hidden></iframe>
+          </div>
+          <div class="pane-foot">
+            <div class="foot-left status" id="status">
+              <span class="status-text" id="statusText" data-i18n="st.ready">Ready</span>
+              <button class="link-btn" id="cancelBtn" data-i18n="btn.cancel" hidden>Cancel</button>
+              <button class="link-btn" id="retryBtn" data-i18n="btn.retry" hidden>Retry</button>
+            </div>
+            <div class="foot-right">
+              <button class="tool-btn" id="copyBtn" disabled title="Copy translation" data-i18n-attr="title:out.copy.t"><svg class="ic"><use href="#i-copy" /></svg><span data-i18n="out.copy">Copy</span></button>
+              <button class="tool-btn solid" id="downloadBtn" disabled title="Download the translated Markdown file" data-i18n-attr="title:out.dl.md.t"><svg class="ic"><use href="#i-download" /></svg><span data-i18n="out.dl.md">Download .md</span></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panes" id="htmlPanes" hidden>
+        <div class="pane pane-src" id="hpSrc">
+          <div class="hp-body">
+            <div class="hp-empty" id="hpEmpty">
+              <div class="hint-icon"><svg class="ic"><use href="#i-code" /></svg></div>
+              <p><span data-i18n="hp.drop">Drop an <b>.html</b> file here, or</span> <button type="button" class="link-btn" id="hpPick" data-i18n="md.pick">choose a file</button></p>
+              <small data-i18n="hp.drop.d">Only the text people read is replaced; code, styles, data structures and everything else stay byte-for-byte the same</small>
+              <ul class="hp-points">
+                <li><svg class="ic"><use href="#i-check" /></svg><span data-i18n="hp.p1">Page text and title / alt / placeholder attributes</span></li>
+                <li><svg class="ic"><use href="#i-check" /></svg><span data-i18n="hp.p2">Interface text in HTML built by scripts</span></li>
+                <li><svg class="ic"><use href="#i-check" /></svg><span data-i18n="hp.p3">Text fields in script data (such as meta, title, description), selectable one by one</span></li>
+                <li><svg class="ic"><use href="#i-shield" /></svg><span data-i18n="hp.p4">Text the code compares, searches or matches with a regex is skipped, so the page keeps working</span></li>
+              </ul>
+            </div>
+            <div class="hp-analyzing" id="hpAnalyzing" hidden><span class="spinner"></span><span data-i18n="hp.analyzing">Analyzing the file structure…</span></div>
+            <div class="hp-scan" id="hpScan" hidden>
+              <div class="hp-sec-title"><b data-i18n="hp.what">What to translate</b><span data-i18n="hp.what.d">Tick the content to translate; numbers are unique characters</span></div>
+              <div class="hp-groups" id="hpGroups"></div>
+              <div class="hp-terms">
+                <div class="hg-head"><b><span data-i18n="set.terms">Keep these words untranslated</span><small data-i18n="hp.terms.d">Brand, product and company names stay as they are</small></b></div>
+                <div class="term-box" id="termBox">
+                  <input type="text" id="termAdd" placeholder="Type a word and press Enter" data-i18n-attr="placeholder:hp.terms.ph" autocomplete="off" spellcheck="false" />
+                </div>
+                <div class="term-sugg" id="termSugg" hidden></div>
+              </div>
+              <div class="hp-note" id="hpNote"></div>
+            </div>
+            <div class="drop-mask"><div><svg class="ic"><use href="#i-upload" /></svg><span data-i18n="hp.release">Release to import the HTML file</span></div></div>
+          </div>
+          <div class="pane-foot">
+            <div class="foot-left">
+              <button class="tool-btn" id="hpUpload" title="Upload an HTML file" data-i18n-attr="title:hp.upload.t"><svg class="ic"><use href="#i-upload" /></svg><span data-i18n="hp.upload">Upload HTML</span></button>
+              <div class="file-chip" id="hpChip" hidden>
+                <svg class="ic"><use href="#i-file" /></svg>
+                <span class="file-name" id="hpName"></span>
+                <button class="chip-x" id="hpClear" aria-label="Remove file" data-i18n-attr="aria-label:file.remove"><svg class="ic"><use href="#i-x" /></svg></button>
+              </div>
+            </div>
+            <div class="foot-right">
+              <span class="counter" id="hpCounter"></span>
+              <button class="primary-btn" id="hpTranslate" disabled>
+                <span class="btn-label" data-i18n="btn.translate">Translate</span>
+                <kbd>⌘ ↵</kbd>
+              </button>
+            </div>
+          </div>
+          <input type="file" id="hpInput" accept=".html,.htm,.xhtml,text/html" hidden />
+        </div>
+
+        <div class="pane pane-dst" id="hpDst">
+          <div class="progress" id="hpProgress" aria-hidden="true"><i id="hpBar"></i></div>
+          <div class="dst-toolbar">
+            <div class="hp-dst-title"><b data-i18n="hp.compare">Source / translation</b></div>
+            <span class="dst-meta" id="hpMeta"></span>
+          </div>
+          <div class="hp-list-wrap">
+            <div class="hp-list" id="hpList"></div>
+            <div class="hp-list-empty" id="hpListEmpty">
+              <svg class="ic"><use href="#i-layers" /></svg>
+              <p data-i18n="hp.empty">After translating, review source and translation here,<br />then download an HTML file with exactly the same structure</p>
+            </div>
+          </div>
+          <div class="pane-foot">
+            <div class="foot-left status" id="hpStatus">
+              <span class="status-text" id="hpStatusText" data-i18n="st.ready">Ready</span>
+              <button class="link-btn" id="hpCancel" data-i18n="btn.cancel" hidden>Cancel</button>
+              <button class="link-btn" id="hpRetry" data-i18n="hp.retry" hidden>Translate the rest</button>
+            </div>
+            <div class="foot-right">
+              <button class="tool-btn" id="hpPreview" disabled title="Open the translated page in a new tab" data-i18n-attr="title:hp.preview.t"><svg class="ic"><use href="#i-eye" /></svg><span data-i18n="out.preview">Preview</span></button>
+              <button class="tool-btn solid" id="hpDownload" disabled title="Download the translated HTML file" data-i18n-attr="title:hp.dl.t"><svg class="ic"><use href="#i-download" /></svg><span data-i18n="hp.dl">Download .html</span></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="seo-sec" aria-labelledby="why-h">
+      <h2 id="why-h" data-i18n="why.h">Why translate documents with LinguaDoc</h2>
+      <div class="features">
+        <div class="feature">
+          <span class="f-ic"><svg class="ic"><use href="#i-layers" /></svg></span>
+          <div><h3 data-i18n="f1.h">Formatting stays intact</h3><p data-i18n="f1.p">Headings, lists, quotes, tables, code blocks, formulas, links and images are kept exactly; only the prose is translated.</p></div>
+        </div>
+        <div class="feature">
+          <span class="f-ic"><svg class="ic"><use href="#i-bolt" /></svg></span>
+          <div><h3 data-i18n="f2.h">No 5,000-character limit</h3><p data-i18n="f2.p">Long documents are split by paragraph and translated in parallel batches: up to 100,000 characters per Markdown file, with automatic retries.</p></div>
+        </div>
+        <div class="feature">
+          <span class="f-ic"><svg class="ic"><use href="#i-globe" /></svg></span>
+          <div><h3 data-i18n="f3.h">Google &amp; Bing, 60+ languages</h3><p data-i18n="f3.p">Switch between Google Translate and Bing Translator in one click, with automatic source-language detection.</p></div>
+        </div>
+        <div class="feature">
+          <span class="f-ic"><svg class="ic"><use href="#i-shield" /></svg></span>
+          <div><h3 data-i18n="f4.h">Private by design</h3><p data-i18n="f4.p">Files are processed in your browser and sent only to the translation service you pick. Nothing is uploaded to or stored on our servers.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="seo-sec" aria-labelledby="how-h">
+      <h2 id="how-h" data-i18n="how.h">How to translate a Markdown or HTML file</h2>
+      <ol class="steps">
+        <li><span class="step-n">1</span><div><h3 data-i18n="how.1.h">Upload or paste</h3><p data-i18n="how.1.p">Drop a .md, .txt or .html file onto the page, or paste Markdown text directly. README files, documentation, blog posts and static web pages all work.</p></div></li>
+        <li><span class="step-n">2</span><div><h3 data-i18n="how.2.h">Pick languages and an engine</h3><p data-i18n="how.2.p">Choose the source language (or let it be detected), the target language, and Google Translate or Bing. Add brand names you want to keep in the original.</p></div></li>
+        <li><span class="step-n">3</span><div><h3 data-i18n="how.3.h">Translate and download</h3><p data-i18n="how.3.p">Review the result side by side, then download the translated .md or .html file. Its structure matches the source file, ready to publish.</p></div></li>
+      </ol>
+    </section>
+
+    <section class="seo-sec" aria-labelledby="langs-h">
+      <h2 id="langs-h" data-i18n="langs.h">Translate Markdown and HTML into 60+ languages</h2>
+      <p class="sec-lead" data-i18n="langs.p">Translate README files, docs and web pages between English, Chinese, Japanese, Korean, Spanish, French, German and many more languages.</p>
+      <ul class="lang-cloud" id="langCloud"><!-- build:langs --><li lang="zh-CN">Chinese (Simplified)</li><li lang="zh-TW">Chinese (Traditional)</li><li lang="en">English</li><li lang="ja">Japanese</li><li lang="ko">Korean</li><li lang="fr">French</li><li lang="de">German</li><li lang="es">Spanish</li><li lang="pt">Portuguese</li><li lang="it">Italian</li><li lang="ru">Russian</li><li lang="ar">Arabic</li><li lang="hi">Hindi</li><li lang="th">Thai</li><li lang="vi">Vietnamese</li><li lang="id">Indonesian</li><li lang="ms">Malay</li><li lang="tr">Turkish</li><li lang="nl">Dutch</li><li lang="pl">Polish</li><li lang="uk">Ukrainian</li><li lang="sv">Swedish</li><li lang="da">Danish</li><li lang="fi">Finnish</li><li lang="no">Norwegian</li><li lang="cs">Czech</li><li lang="sk">Slovak</li><li lang="el">Greek</li><li lang="he">Hebrew</li><li lang="hu">Hungarian</li><li lang="ro">Romanian</li><li lang="bg">Bulgarian</li><li lang="hr">Croatian</li><li lang="sr">Serbian</li><li lang="sl">Slovenian</li><li lang="lt">Lithuanian</li><li lang="lv">Latvian</li><li lang="et">Estonian</li><li lang="fa">Persian</li><li lang="ur">Urdu</li><li lang="bn">Bengali</li><li lang="ta">Tamil</li><li lang="te">Telugu</li><li lang="mr">Marathi</li><li lang="gu">Gujarati</li><li lang="fil">Filipino</li><li lang="km">Khmer</li><li lang="lo">Lao</li><li lang="my">Myanmar</li><li lang="mn">Mongolian</li><li lang="kk">Kazakh</li><li lang="uz">Uzbek</li><li lang="sw">Swahili</li><li lang="af">Afrikaans</li><li lang="ca">Catalan</li><li lang="ga">Irish</li><li lang="is">Icelandic</li><li lang="la">Latin</li><!-- /build:langs --></ul>
+    </section>
+
+    <section class="seo-sec" aria-labelledby="faq-h">
+      <h2 id="faq-h" data-i18n="faq.h">Frequently asked questions</h2>
+      <div class="faq">
+        <details class="faq-item"><summary data-i18n="faq.1.q">Is LinguaDoc free to use?</summary><div class="faq-a" data-i18n="faq.1.a">Yes. LinguaDoc is free and needs no sign-up. It uses the same public web translation services as Google Translate and Microsoft Bing Translator.</div></details>
+        <details class="faq-item"><summary data-i18n="faq.2.q">How large a file can I translate?</summary><div class="faq-a" data-i18n="faq.2.a">Markdown and text files can be up to 100,000 characters, far beyond the roughly 5,000-character limit of the Google and Bing web pages. HTML files can be up to 60 MB. Long content is split into batches and translated automatically.</div></details>
+        <details class="faq-item"><summary data-i18n="faq.3.q">Will translation break my Markdown formatting?</summary><div class="faq-a" data-i18n="faq.3.a">No. Headings, lists, task lists, tables, code blocks, inline code, links, images, footnotes, HTML and YAML front matter are preserved. Only human-readable text is sent for translation.</div></details>
+        <details class="faq-item"><summary data-i18n="faq.4.q">How does HTML translation keep my page working?</summary><div class="faq-a" data-i18n="faq.4.a">Only the text people read is replaced. Scripts, styles, attributes, data keys and embedded images are untouched, and any text that the page’s code compares, searches or matches with a regular expression is skipped automatically.</div></details>
+        <details class="faq-item"><summary data-i18n="faq.5.q">Can I keep brand or product names in the original language?</summary><div class="faq-a" data-i18n="faq.5.a">Yes. Add them to the “Keep these words untranslated” list. For HTML files, LinguaDoc also suggests likely brand names after analyzing the file.</div></details>
+        <details class="faq-item"><summary data-i18n="faq.6.q">Should I use Google Translate or Bing?</summary><div class="faq-a" data-i18n="faq.6.a">Both are free and you can switch at any time. Bing is often a little faster; Google tends to read more naturally when brand names are protected. If one service is blocked on your network, use the other.</div></details>
+        <details class="faq-item"><summary data-i18n="faq.7.q">Are my documents uploaded or stored?</summary><div class="faq-a" data-i18n="faq.7.a">No. Files are read in your browser and the text is sent only to the translation service you choose. LinguaDoc does not keep a copy.</div></details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="container">
+      <span data-i18n="foot.note">Translations by Google Translate and Microsoft Translator are for reference only.</span>
+      <span><span data-i18n="foot.keys">Shortcut:</span> <kbd>Ctrl/⌘</kbd> + <kbd>Enter</kbd> <span data-i18n="foot.keys2">to translate</span></span>
+    </div>
+  </footer>
+
+  <div class="toast-stack" id="toasts" aria-live="polite"></div>
+
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/languages.js"></script>
+  <script src="assets/js/md-engine.js"></script>
+  <script src="assets/js/translator.js"></script>
+  <script src="assets/js/html-engine.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/html-mode.js"></script>
+</body>
+</html>

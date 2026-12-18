@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<!-- 用无头浏览器以 file:// 打开，验证本地模式下两个引擎均可直连（结果写入 #result） -->
+<html><head><meta charset="utf-8"></head><body><pre id="result">pending</pre>
+<script src="../public/assets/js/languages.js"></script>
+<script src="../public/assets/js/md-engine.js"></script>
+<script src="../public/assets/js/translator.js"></script>
+<script>
+(async function () {
+  var md = '# Hello\n\nThis is **important** and `code` stays. See [docs](https://a.dev).\n\n| A | B |\n|---|---|\n| one | two |\n';
+  var out = { protocol: location.protocol };
+  for (var eng of ['google', 'microsoft']) {
+    try {
+      var doc = MdEngine.parseDocument(md);
+      var tr = await Translator.translateDocument(doc, { engine: eng, from: 'auto', to: 'zh-CN' });
+      out[eng] = MdEngine.assemble(doc, tr, { cjkTarget: true }).text;
+    } catch (e) { out[eng] = 'ERR ' + e.message; }
+  }
+  document.getElementById('result').textContent = JSON.stringify(out, null, 1);
+})();
+</script></body></html>
