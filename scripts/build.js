@@ -11,7 +11,8 @@
  *   public/sitemap.xml  含 hreflang 的站点地图
  *   public/robots.txt
  *
- * SITE_URL 未设置时沿用 index.html 中现有 canonical 的域名（首次为 https://linguadoc.pages.dev）。
+ * 站点地址优先取环境变量 SITE_URL，其次 site.config.json 的 siteUrl。
+ * site.config.json 中的 googleSiteVerification / bingSiteVerification 会写成站长平台验证用的 <meta> 标签。
  */
 'use strict';
 const fs = require('fs');
@@ -22,9 +23,11 @@ global.self = global;
 const I18N = require(path.join(PUB, 'assets/js/i18n.js'));
 const LANGS = require(path.join(PUB, 'assets/js/languages.js'));
 
+const CONFIG_PATH = path.join(__dirname, '..', 'site.config.json');
+const CONFIG = fs.existsSync(CONFIG_PATH) ? JSON.parse(fs.readFileSync(CONFIG_PATH, 'utf8')) : {};
 const src = fs.readFileSync(path.join(PUB, 'index.html'), 'utf8');
 const prevCanonical = (/<link rel="canonical" href="([^"]+)"/.exec(src) || [])[1];
-const SITE = (process.env.SITE_URL || (prevCanonical ? new URL(prevCanonical).origin : 'https://linguadoc.pages.dev')).replace(/\/+$/, '');
+const SITE = (process.env.SITE_URL || CONFIG.siteUrl || (prevCanonical ? new URL(prevCanonical).origin : 'https://linguadoc.pages.dev')).replace(/\/+$/, '');
 const URLS = { en: SITE + '/', zh: SITE + '/zh' };
 const HTML_LANG = { en: 'en', zh: 'zh-CN' };
 
@@ -105,6 +108,8 @@ function seoBlock(lang, bodyHtml) {
     `  <meta name="description" content="${esc(s.description)}" />`,
     `  <meta name="keywords" content="${esc(s.keywords)}" />`,
     `  <meta name="robots" content="index, follow, max-image-preview:large" />`,
+    ...(CONFIG.googleSiteVerification ? [`  <meta name="google-site-verification" content="${esc(CONFIG.googleSiteVerification)}" />`] : []),
+    ...(CONFIG.bingSiteVerification ? [`  <meta name="msvalidate.01" content="${esc(CONFIG.bingSiteVerification)}" />`] : []),
     `  <link rel="canonical" href="${url}" />`,
     `  <link rel="alternate" hreflang="en" href="${URLS.en}" />`,
     `  <link rel="alternate" hreflang="zh-CN" href="${URLS.zh}" />`,
